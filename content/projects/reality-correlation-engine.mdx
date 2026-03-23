@@ -1,0 +1,47 @@
+---
+title: "Reality Correlation Engine"
+slug: "reality-correlation-engine"
+description: "Conceived and architected an 11-engine system that validates ticket data against infrastructure reality — fixing the garbage data that prevents AI from auto-resolving tickets at scale."
+highlights:
+  - "11-engine system validating ticket data against infrastructure reality"
+  - "Fixes 20-40% miscategorized tickets and 50-60% empty resolution fields"
+  - "Enables 60%+ AI auto-resolution at scale"
+  - "Only end-to-end data quality pipeline in the market (paired with CMDB IE)"
+tags: ["AI Architecture", "Ticket Intelligence", "MCP", "Incident Correlation", "Enterprise IT"]
+coverImage: ""
+liveUrl: ""
+githubUrl: ""
+featured: true
+order: 2
+published: true
+---
+
+## The Thesis
+
+Even with a clean CMDB, enterprise AI still can't resolve tickets because the ticket data itself is garbage. 20–40% of tickets are miscategorized, 50–60% have empty resolution fields, and there's zero correlation between tickets and infrastructure events. A human-resolved L1 ticket costs $22; an AI-resolved ticket costs $2–4. But AI can't get to 60%+ auto-resolution when the data it learns from is systematically wrong.
+
+## My Role
+
+Creator & Architect — identified ticket data quality as the universal blocker for AI-resolved tickets, designed the 11-engine architecture, authored the full product blueprint at FuturePath AI.
+
+## The Architecture
+
+An 11-engine system that sits between raw ticket data and AI consumption, validating every ticket against infrastructure reality via MCP connections.
+
+- **Engine 1** — Event-Ticket Mapper: cross-references tickets against infra events using clean CMDB topology
+- **Engine 2** — Intelligent Categorization: validates categories against monitoring signals
+- **Engine 3** — Resolution Reconstruction: rebuilds what actually happened for empty resolution fields
+- **Engine 4** — Incident Correlation: groups related tickets, alerts, and events into unified clusters
+- **Engine 5** — Duplicate Detection: clusters duplicates using infrastructure signals, not just text
+- **Engine 6** — Impact-Based Priority Scorer: replaces human-assigned priority with calculated impact
+- **Engine 7** — Proactive Incident Intelligence: predicts tickets from infrastructure degradation patterns
+- **Engine 8** — Resolution Verification: confirms fixes actually worked post-closure
+- **Engine 9** — Recurring Pattern Detector: finds chronic problems hiding behind individual tickets
+- **Engine 10** — Change-Incident Correlator: links incidents to recent changes
+- **Engine 11** — Taxonomy Normalizer: retires obsolete categories, suggests modern ones
+
+## The Pipeline
+
+**Clean CMDB (CMDB IE)** → **Infrastructure Observability (MCPs)** → **Reality Correlation (RCE)** → **AI Consumes Enriched Output**
+
+The RCE depends on CMDB IE — without clean infrastructure maps, correlation falls apart. Together, they create the only end-to-end data quality pipeline in the market.

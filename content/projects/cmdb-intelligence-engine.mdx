@@ -1,0 +1,44 @@
+---
+title: "CMDB Intelligence Engine"
+slug: "cmdb-intelligence-engine"
+description: "Conceived and architected a 10-engine system that cross-references CMDB data against live traffic, monitoring telemetry, and incident patterns — fixing the data foundation that makes enterprise AI trustworthy."
+highlights:
+  - "10-engine system auto-discovering CMDB relationships from live traffic"
+  - "Entity Resolution across 15-20+ monitoring tools"
+  - "Fixes why 30% of enterprise AI projects fail after PoC"
+  - "Confidence scoring from 60% → 99% per finding"
+tags: ["AI Architecture", "CMDB", "Entity Resolution", "NetFlow", "ServiceNow", "Enterprise IT"]
+coverImage: ""
+liveUrl: ""
+githubUrl: ""
+featured: true
+order: 1
+published: true
+---
+
+## The Thesis
+
+Enterprise AI in IT operations is failing at scale — not because the AI is bad, but because the data it runs on is broken. Only 17% of organizations say their CMDB is fully accurate. Forrester declared CMDB dead in 2025. I traced this to three compounding blockers: stale discovery, manual relationship maintenance, and monitoring tool sprawl with no entity resolution.
+
+## My Role
+
+Creator & Architect — conceived the problem framing, designed the 10-engine architecture, authored the full product blueprint at FuturePath AI.
+
+## The Architecture
+
+A 10-engine system that cross-references CMDB data against three sources of truth more reliable than the CMDB itself: live traffic patterns (NetFlow/SNMP), monitoring tool telemetry (SolarWinds, DNAC, Datadog), and incident correlation patterns.
+
+- **Engine 0** — Entity Resolution: one asset, one identity across all systems
+- **Engine 1** — Discovery: builds the "Reality Inventory" from live infrastructure
+- **Engine 2** — Relationship Mapper: infers connections from observed traffic behavior
+- **Engine 3** — Gap Analyzer: diffs reality against CMDB, detects four finding types
+- **Engine 4** — Confidence Scorer: multi-source evidence scoring (60% → 99%)
+- **Engine 5** — Remediation Workflow: auto-approve, review, or flag buckets
+- **Engine 6** — Ephemeral Infrastructure Adapter: handles Kubernetes and auto-scaling
+- **Engine 7** — Drift Prevention: real-time monitoring for CMDB drift
+- **Engine 8** — Evidence Engine: auditable proof for every finding
+- **Engine 9** — Environment Learning: 1–2 week observation before generating findings
+
+## The Market Gap
+
+ServiceNow Discovery finds what exists but doesn't validate whether it's still true. AIOps platforms correlate alerts but don't fix underlying data quality. Nobody auto-discovers CMDB relationships from actual traffic patterns. That's the gap this product fills.

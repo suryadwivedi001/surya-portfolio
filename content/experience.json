@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1",
+    "company": "FuturePath.AI",
+    "role": "Technical Product Manager & Product Leader",
+    "startDate": "2025-12",
+    "endDate": null,
+    "current": true,
+    "description": "Own the TechOps AI Orchestration Platform and 9 enterprise products — pioneering Service as a Software where the platform churns out domain-specific AI tools for different personas. Reports directly to CPO. Platform spans 7 modules, 5 agent types, MCP-based tooling, and dual governance (guardrails + HITL approvals).",
+    "achievements": [
+      "Conceived CMDB Intelligence Engine — 10-engine architecture auto-discovering CMDB relationships from live traffic patterns across 15-20+ monitoring tools",
+      "Conceived Reality Correlation Engine — 11-engine architecture validating ticket data against infrastructure reality, forming the only end-to-end data quality pipeline in the market",
+      "Shipped Solutions Assist — 12 AI agents, 14 automated triggers, Salesforce bidirectional sync for deal intelligence",
+      "Built the CoResolve Suite — 6 domain-specific AI products: NOC Command Center, NOC Virtual Analyst, Network, Compute, Hybrid Cloud, and MIM+CFCR",
+      "96% reduction in diagnostic time via parallelized diagnostic agents (15 min to 30 seconds per incident)",
+      "90%+ alert noise reduction through unified cross-domain triage replacing 15-30 NOC analysts",
+      "Targeting 30-50% auto-resolution rate on 50,000+ tickets/year via NVA autonomous engine"
+    ],
+    "technologies": [
+      "AI Agents",
+      "MCP",
+      "CMDB",
+      "Entity Resolution",
+      "ServiceNow",
+      "Salesforce",
+      "Cisco DNAC",
+      "Palo Alto",
+      "SolarWinds",
+      "Azure",
+      "RAG",
+      "LLMs"
+    ]
+  },
+  {
+    "id": "2",
+    "company": "Wipro Gallagher Solutions",
+    "role": "AI Transformation Consultant & Product Manager",
+    "startDate": "2021-07",
+    "endDate": "2025-11",
+    "current": false,
+    "description": "Led AI-driven lending solutions and product strategy for B2B SaaS platforms. Redesigned a legacy Loan Origination System into a modular credit card origination platform with +83% approval rates and 428% first-year ROI.",
+    "achievements": [
+      "+83% approval rate and -93% decision time on credit card origination platform — 200,000+ new accounts, $12M incremental annual revenue",
+      "30% improvement in loan closure rates via GenAI integration in real estate lending",
+      "25% revenue growth through tailored financial product recommendations",
+      "Automated 95% of application workflows (up from 60%), enabling $59M+ client onboarding",
+      "Led UX design and wireframing for 750+ B2B SaaS application screens"
+    ],
+    "technologies": [
+      "AI/ML",
+      "GenAI",
+      "LangChain",
+      "Figma",
+      "NetOxygen",
+      "Agile",
+      "SQL"
+    ]
+  },
+  {
+    "id": "3",
+    "company": "Veefitt Ventures (OVIS)",
+    "role": "Co-founder & Growth Product Manager",
+    "startDate": "2020-01",
+    "endDate": "2021-06",
+    "current": false,
+    "description": "Co-founded a fitness CRM startup at NIT Jalandhar. Built an integrated platform for fitness professionals to manage clients, create diet plans, and track progress.",
+    "achievements": [
+      "Launched MVP with 50+ fitness coaches onboarded",
+      "Built complete client management, diet planning, and progress tracking features",
+      "Designed subscription-based business model with trainer monetization tools"
+    ],
+    "technologies": [
+      "React",
+      "Product Design",
+      "CRM",
+      "Growth Strategy",
+      "User Research"
+    ]
+  },
+  {
+    "id": "4",
+    "company": "NIT Jalandhar",
+    "role": "B.Tech — Instrumentation & Control Engineering",
+    "startDate": "2017-08",
+    "endDate": "2021-05",
+    "current": false,
+    "description": "Studied Instrumentation and Control Engineering. Actively involved in leadership roles and extracurricular engineering projects.",
+    "achievements": [
+      "President, Robotics Society",
+      "Award-winning Electric Vehicle Team Member (ESVC 2019)",
+      "Co-founded OVIS — Complete Fitness Solution"
+    ],
+    "technologies": [
+      "Robotics",
+      "IoT",
+      ".NET",
+      "Angular",
+      "Software Development"
+    ]
+  }
+]

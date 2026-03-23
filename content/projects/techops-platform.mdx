@@ -1,0 +1,46 @@
+---
+title: "TechOps & AI Orchestration Platform"
+slug: "techops-platform"
+description: "A multi-tenant enterprise platform that deploys autonomous AI agents for IT operations — with MCP-based tooling, RAG knowledge, dual governance, and a self-improving feedback loop."
+highlights:
+  - "9 enterprise products on a single orchestration platform"
+  - "5 agent types, 7 modules, MCP-based tooling"
+  - "8,900+ automation executions across 100+ agents"
+  - "Dual governance: guardrails + human-in-the-loop approvals"
+tags: ["AI Agents", "MCP", "RAG", "Multi-Tenant", "Enterprise SaaS", "LLMs", "pgvector"]
+coverImage: ""
+liveUrl: ""
+githubUrl: ""
+featured: true
+order: 4
+published: true
+---
+
+## The Platform
+
+TechOps is a full-stack AI orchestration platform I own and lead at **FuturePath.AI**. It enables enterprises to deploy autonomous AI agents that detect, triage, investigate, and resolve IT operational issues — with human-in-the-loop governance at every step.
+
+## Architecture
+
+The platform is built around **7 core modules** organized in three layers:
+
+**Governance Layer** — SuperAdmin (platform control), Org Admin (tenant governance), Analytics (observability across 6 dashboards)
+
+**Core Engine** — Knowledge Neuron (RAG with 4 chunking strategies), Capabilities (MCP servers for external tool access), Skills (structured SOPs), Triggers (event-driven automation)
+
+**Agents & Applications** — 5 agent types (Chat, Automation, Widget, Structured, Subagent), Applications (work-item-centric operational solutions), Executions & Approvals (runtime monitoring + HITL)
+
+## Key Innovations
+
+- **Two-Tier Enablement Model** — SuperAdmin registers resources at platform level; Org Admin configures for their tenant. Clean multi-tenancy.
+- **Skill Indirection Layer** — Same SOP, different environments. Skills bind to MCP slots, not servers directly — enabling prod/dev reuse.
+- **Self-Improving Feedback Loop** — Manual investigations create runtime skills that automation agents pick up for future incidents.
+- **Dual Governance** — Guardrails (automatic content validation at 6 pipeline points) + Approvals (manual tool-level HITL gates) running in parallel.
+
+## Scale
+
+- 100+ agents across 5 types
+- 8,900+ automation executions
+- 42 knowledge datasets
+- 8 registered MCP servers (44 discovered)
+- 6 analytics dashboards (Costs, Performance, Engagement, Value, Tracing, Overview)

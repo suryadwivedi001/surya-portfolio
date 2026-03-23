@@ -1,0 +1,87 @@
+---
+title: "Credit Card Origination Platform"
+slug: "credit-card-origination"
+client: "Enterprise Banking Client"
+date: "2024-01-15"
+description: "Redesigned a legacy Loan Origination System into a modular, AI-powered credit card origination platform — improving approval rates by 83% and reducing decision time by 93%."
+tags: ["Credit Cards", "Loan Origination", "Digital Banking", "Risk Engine", "Microservices"]
+coverImage: ""
+role: "Product Manager"
+duration: "9-12 months"
+impact: "+83% Approval Rate"
+published: true
+order: 1
+---
+
+## The Problem
+
+The legacy Loan Origination System (NetOxygen) forced credit card applicants through 20+ field forms, resulting in:
+
+- **62% mobile abandonment rate**
+- **23% approval rate** (industry average: 35%)
+- **3+ minute decision times**
+- Zero fallback options for declined applicants
+- **$50M revenue opportunity lost annually**
+- **150,000+ potential customers lost per year**
+
+## Research & Discovery
+
+- 150 survey responses collected
+- 25 in-depth interviews conducted
+- Usability testing with 15 participants
+- Competitive analysis of 8 card issuers
+
+### Key Personas
+
+1. **Taylor (First-Time Applicant):** 22–25, fears credit score damage from applications
+2. **Morgan (Busy Professional):** 28–35, needs speed and mobile optimization
+3. **Alex (Credit Builder):** 25–40, thin credit file, needs alternative pathways
+
+## The Solution
+
+A modular origination platform extending NetOxygen with Angular frontend, RESTful microservices, a rule-based decision engine with ML risk scoring, and automated TILA/FCRA compliance.
+
+### 5-Phase User Journey
+
+1. **Entry & Eligibility (0–30s):** Only 3 initial fields, auto-complete, real-time validation
+2. **Soft Credit Check (30–45s):** No score impact, 8 risk attributes extracted
+3. **Decision Engine & Tiering (45–60s):** Proprietary 8-attribute risk scoring model, 4-tier matrix (A/B/C/D) against FICO
+4. **Personalized Offers (60–90s):** Maximum 3 cards shown, sorted by customer fit
+5. **Application Completion (90–120s):** Simplified income/employment, one-click consent
+
+### Credit Limit Formula
+
+`MIN(Tier_Base_Amount, Monthly_Income × Income%, Highest_Existing_Line × Line%)`
+
+### Fallback & Cross-Sell Strategy
+
+- Secured card path: **38% conversion** of declined applicants
+- Credit builder program: **22% conversion**
+- **78% graduation rate** to unsecured cards after 12 months
+
+## Results
+
+| Metric | Before | After | Change |
+|--------|--------|-------|--------|
+| Approval Rate | 23% | 42% | +83% |
+| Decision Time | 180s | 12s | -93% |
+| Abandonment | 62% | 43% | -31% |
+| Launch Speed | 21 days | 4 days | -81% |
+| CSAT | 3.2 | 4.6 | +44% |
+
+**Additional Impact:**
+- 200,000+ new accounts opened
+- $12M incremental annual revenue
+- $2.3M cost savings in manual processing
+- 40% fewer support calls
+- 100% regulatory audit compliance
+- **ROI: 428% in first year** (payback: 2.8 months on $2.8M investment)
+
+## Future Roadmap
+
+- AI-driven offer optimization
+- Open Banking income verification
+- Voice-first applications (Alexa/Google)
+- Multi-language support
+- Point-of-sale instant credit
+- Financial wellness integration

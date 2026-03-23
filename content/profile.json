@@ -1,0 +1,58 @@
+{
+  "name": "Surya Prakash Dhar Dwivedi",
+  "title": "Product Leader — FuturePath.AI",
+  "tagline": "Technical Product Manager at FuturePath AI — I own the TechOps platform and 9 AI-powered products that make enterprise IT operations autonomous.",
+  "about": "I'm a Technical Product Manager at FuturePath AI where I own the TechOps AI Orchestration Platform and 9 enterprise products, all built on one thesis: enterprise AI fails not because the AI is bad, but because the data it runs on is broken. At the forefront of Service as a Software, I lead a multi-tenant platform with 5 agent types, MCP-based tooling, and dual governance that churns out different AI-powered tools for different personas — NOC analysts, network engineers, compute teams, ITSM managers, and sales teams. I conceived the CMDB Intelligence Engine (10-engine system fixing infrastructure data quality) and the Reality Correlation Engine (11-engine system fixing ticket data quality) — together forming the only end-to-end data quality pipeline in the market. I shipped Solutions Assist (12-agent deal intelligence platform) and the CoResolve Suite — 6 domain-specific AI products covering NOC operations, network troubleshooting, compute fleet management, hybrid cloud diagnostics, and major incident management. Previously, I spent 4+ years at Wipro Gallagher Solutions leading AI-driven lending solutions with +83% approval rates and 428% first-year ROI. Started as a software developer (.NET, Angular), co-founded OVIS (fitness CRM) at NIT Jalandhar.",
+  "quote": "Problem Solver, Storyteller, Thinker and a Newbie martial artist who enjoys being challenged and accepts his mistakes and usually loves exploring why a mistake happened in the first place.",
+  "skills": {
+    "technical": [
+      "AI Agent Orchestration",
+      "Service as a Software",
+      "Data Quality Architecture",
+      "Product Strategy",
+      "CMDB & ITSM Systems",
+      "MCP & RAG Systems",
+      "Entity Resolution",
+      "Enterprise SaaS",
+      "Autonomous Agent Design",
+      "Agile & Scrum"
+    ],
+    "tools": [
+      "LLMs & LangChain",
+      "ServiceNow & SolarWinds",
+      "Cisco DNAC & Palo Alto",
+      "Salesforce Integration",
+      "Figma & Balsamiq",
+      "Python & SQL",
+      "Azure & AWS"
+    ]
+  },
+  "backgroundParagraphs": [
+    "I bring a strong entrepreneurial foundation from co-founding OVIS at NIT Jalandhar, where I served as President of the Robotics Society and was part of the award-winning ESVC 2019 Electric Vehicle team.",
+    "My approach combines neutral analysis, collaborative brainstorming, and execution-focused implementation to deliver measurable impact — from 96% diagnostic time reduction to 90%+ alert noise elimination across enterprise IT operations."
+  ],
+  "marqueeSkills": [
+    "Service as a Software",
+    "AI Agent Orchestration",
+    "Product Strategy",
+    "MCP & RAG Systems",
+    "ITSM Automation",
+    "Data Quality",
+    "Enterprise SaaS",
+    "B2B Products"
+  ],
+  "marqueeImpact": [
+    "9 Products Owned",
+    "96% Diagnostic Reduction",
+    "90%+ Noise Elimination",
+    "30-50% Auto-Resolution",
+    "10-Engine CMDB System",
+    "12 AI Agents Shipped"
+  ],
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/surya-prakash-dhar-dwivedi/",
+    "github": "https://github.com/suryadwivedi",
+    "email": "surya.dwivedi01@outlook.com",
+    "phone": "+91 8847313113"
+  }
+}

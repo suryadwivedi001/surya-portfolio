@@ -39,13 +39,13 @@ const CHAPTERS = [
         period: "2023 – 2024",
         role: "Product Manager — Credit Card Origination",
         label: "The Build",
-        body: "+83% approval rate. −93% decision time. 428% ROI. Real learning: constraints aren't limitations — they're the brief. The best decisions came from what we couldn't do.",
+        body: "Raised approval rates +83% and cut decision time 93% (X & Y) by re-architecting the credit-card origination pipeline around constraint-driven design (Z) — 428% first-year ROI. Real learning: constraints aren't limitations — they're the brief.",
       },
       {
         period: "2024 – 2025",
         role: "AI PM — Underwriting Automation",
         label: "The AI Reckoning",
-        body: "Built AI guidance for the 5% of loans that couldn't be auto-approved. AI doesn't replace human judgment — it amplifies it. But only if the data underneath is trustworthy. This is where my data-quality obsession was born.",
+        body: "Extended AI automation to the 5% of loans that couldn't auto-approve (X) by building underwriting guidance that amplifies — not replaces — human judgment on trustworthy data (Z). This is where my data-quality obsession was born.",
       },
     ],
   },
@@ -58,7 +58,59 @@ const CHAPTERS = [
     accent: "#e11d48",
     insight: "9 products. One orchestration layer. Service as a Software. The insight that rewired how I think: don't build a product — build a platform that generates products for different personas. The best platform disappears. The product feels inevitable, not engineered.",
     built: "Platform Thinking",
-    acts: null,
+    acts: [
+      {
+        period: "2025 – Present",
+        role: "TechOps Platform & 9 Products",
+        label: "The Platform",
+        body: "Own and ship 9 enterprise products on one orchestration platform (X) — 12,000+ tickets worked by AI agents at 94–98% execution success and $0.10–0.23 per ticket (Y) — by architecting MCP-based tooling, dual governance, and a self-improving skill loop (Z).",
+      },
+      {
+        period: "2026",
+        role: "Enterprise Deployments",
+        label: "The Adoption Curve",
+        body: "Grew weekly agent usage 144 → 748 actions in five weeks with 83% week-over-week retention (X & Y) by shipping adoption analytics, an in-product capabilities pane, and a Partner Deployment Kit for repeatable enterprise rollouts (Z).",
+      },
+      {
+        period: "2026",
+        role: "Unit Economics",
+        label: "The Cost Curve",
+        body: "Drove per-ticket AI cost down to $0.10–0.23 while holding 94–98% execution success (X & Y) by tuning model tiers, automation pack design, and a biweekly release train with a preview environment per PR (Z).",
+      },
+    ],
+  },
+];
+
+const IMPACTS = [
+  {
+    metric: "12,000+",
+    outcome: "Resolved enterprise IT tickets with autonomous AI agents at 94–98% execution success",
+    method: "Architecting a multi-tenant orchestration platform with MCP tooling, RAG knowledge, and dual governance",
+  },
+  {
+    metric: "5×",
+    outcome: "Grew weekly agent usage from 144 to 748 actions in five weeks on a live enterprise deployment",
+    method: "Shipping adoption analytics, an in-product capabilities pane, and a Partner Deployment Kit for rollouts",
+  },
+  {
+    metric: "$0.10",
+    outcome: "Cut per-ticket AI cost to ten cents while holding 97–98% execution success at scale",
+    method: "Migrating execution to a cost-optimized LLM tier and redesigning automation packs",
+  },
+  {
+    metric: "96%",
+    outcome: "Reduced diagnostic time for enterprise IT incidents",
+    method: "Conceiving the CMDB Intelligence Engine and Reality Correlation Engine — 21 engines that fix the data before AI touches it",
+  },
+  {
+    metric: "+83%",
+    outcome: "Raised loan approval rates while cutting decision time by 93% — 428% first-year ROI",
+    method: "Re-architecting the credit-card origination pipeline around constraint-driven design",
+  },
+  {
+    metric: "83%",
+    outcome: "Held week-over-week user retention across 58 active users on a production deployment",
+    method: "Iterating onboarding with usage telemetry and per-tenant adoption dashboards",
   },
 ];
 
@@ -221,6 +273,39 @@ export function AboutSection({ profile }: { profile: Profile }) {
           ))}
           {/* Close border */}
           <div className="border-t border-border" />
+        </div>
+      </div>
+
+      {/* ── IMPACT: X-Y-Z — Outcome · Metric · Method ── */}
+      <div className="max-w-[1100px] mx-auto px-6 mt-20">
+        <div className="fade-in mb-10">
+          <p className="text-xs font-semibold uppercase tracking-[3px] text-muted mb-3">Impact</p>
+          <h3 className="font-[family-name:var(--font-display)] text-[clamp(24px,3vw,36px)] font-bold text-foreground mb-2 leading-tight">
+            Every claim, structured the same way.
+          </h3>
+          <p className="text-sm text-muted max-w-[640px] leading-relaxed">
+            What I delivered <span className="text-accent font-semibold">(X)</span> · the hard number behind it{" "}
+            <span className="text-accent font-semibold">(Y)</span> · how I made it happen{" "}
+            <span className="text-accent font-semibold">(Z)</span>.
+          </p>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {IMPACTS.map((imp, i) => (
+            <div
+              key={i}
+              className="fade-in rounded-xl border border-border p-5 bg-card hover:border-accent hover:-translate-y-0.5 transition-all duration-200"
+              style={{ transitionDelay: `${i * 0.05}s` }}
+            >
+              <p className="font-[family-name:var(--font-display)] text-[40px] font-bold leading-none text-accent transition-colors duration-500 mb-4">
+                {imp.metric}
+              </p>
+              <p className="text-sm font-bold text-foreground leading-snug mb-2">{imp.outcome}</p>
+              <p className="text-xs text-muted leading-relaxed">
+                <span className="font-semibold text-secondary uppercase tracking-[1px] text-[10px] block mb-1">How</span>
+                {imp.method}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
 

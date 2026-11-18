@@ -154,7 +154,7 @@ The CoResolve suite is six domain-specific applications, each targeting a distin
 
 **NOC Command Center CoResolve** — Single pane of glass for Level 1 NOC operations. Chat agents field analyst queries. Automation agents triage incoming alerts, correlate across domains (network + compute + cloud simultaneously), and prioritize incident queues. The Command Center reduced mean-time-to-triage by giving L1 analysts AI-assisted context for every alert — without requiring them to context-switch between five monitoring tools.
 
-**NOC Virtual Analyst (NVA / CCVA)** — The autonomous investigation engine. When an incident is triaged, NVA picks it up. It queries CMDB, pulls topology data, runs diagnostic tools via MCP (ping tests, log pulls, trace routes), correlates findings, and either resolves autonomously or produces a fully documented investigation report for L2 handoff. 8,900+ automation executions to date. The metric that matters: L2 engineers spend their time on decisions, not data collection.
+**NOC Virtual Analyst (NVA / CCVA)** — The autonomous investigation engine. When an incident is triaged, NVA picks it up. It queries CMDB, pulls topology data, runs diagnostic tools via MCP (ping tests, log pulls, trace routes), correlates findings, and either resolves autonomously or produces a fully documented investigation report for L2 handoff. 12,000+ tickets worked by AI agents to date, at 94–98% execution success and $0.10–0.23 per ticket. The metric that matters: L2 engineers spend their time on decisions, not data collection.
 
 **Network CoResolve** — Multi-vendor network troubleshooting. Integrates with Cisco DNAC, Palo Alto firewalls, SolarWinds, and SD-WAN controllers via MCP. When network issues surface (high error rates, BGP flapping, QoS violations), agents pull device telemetry, identify root cause, and execute remediation steps — or route to human approval for configuration changes. The multi-vendor complexity is abstracted by the Skill Indirection Layer — the same troubleshooting skill works whether the device is Cisco or Palo Alto.
 
@@ -220,13 +220,32 @@ This is what "Service as a Software" actually means in practice — the service 
 
 ---
 
+## Shipping at Scale: May–November 2026
+
+A platform is only as credible as its release cadence. Over six months, the platform shipped across every layer — commercial, adoption, UX, AI, and engineering:
+
+| Area | What shipped |
+|---|---|
+| Commercial | Self-hosted licensing — time-limited, per-tenant, online or air-gapped, remotely revocable |
+| Partner scale | Partner Deployment Kit — runbooks, Terraform, and validation scripts for repeatable enterprise rollouts |
+| Adoption | CoResolve analytics and adoption dashboards on every deployment; shared dashboard kit; in-product Help & capabilities pane |
+| UX | Workspace redesign with URL-persisted filters; agent builder rebuilt to WCAG 2.2 AA; streaming answers |
+| AI | Knowledge enrichment from tickets and attachments with one-click recipes; Document/SOP Analyzer with quality scoring; one-click KB article generation from any ticket; Skills Assist pipeline (Suggested → In Progress → Live) |
+| Security ops | SOC CoResolve — security alerts converted into triaged work items |
+| Cost | Migration to a cost-optimized LLM tier, cutting per-ticket cost to $0.10–0.33 |
+| Engineering | Biweekly release train, a preview environment per PR, and a CI migration saving $450–600/month |
+| Architecture | Namespace design so one org can run multiple isolated instances of the same application |
+| Launch | Future8, launched September 30 |
+
 ## Scale & Validation
 
-As of March 2026, the platform is in active deployment with enterprise customers:
+As of November 2026, the platform runs in production with enterprise customers across healthcare, food production, data centre security, and energy manufacturing — deployed through a Big Four consulting partner.
 
 | Metric | Value |
 |---|---|
-| Automation executions | 8,900+ |
+| Tickets worked by AI agents | 12,000+ |
+| Execution success rate | 94–98% |
+| Cost per ticket | $0.10–$0.23 |
 | Agents deployed | 100+ across 5 types |
 | MCP servers registered | 8 (44 tools discovered) |
 | Knowledge datasets | 42 |
@@ -235,8 +254,39 @@ As of March 2026, the platform is in active deployment with enterprise customers
 | Data quality engines | 21 (10 CMDB IE + 11 RCE) |
 | AI agents in Solutions Assist | 12 |
 | Trigger types supported | 14 |
+| Automations in delivery pipeline | ~40 |
+| Release cadence | Every 2 weeks, preview environment per PR |
 
-The metric that matters most isn't in this table. It's the one you can't easily measure: **how many incidents were handled autonomously without anyone noticing**. That's the goal. The best automation is the one that makes the problem invisible.
+### In Production: Client Outcomes
+
+**Fortune 100 healthcare insurer — live since July 2026.** NOC Virtual Analysts and engineer-assist agents across four infrastructure towers:
+
+| Metric | Value |
+|---|---|
+| Tickets worked by Virtual Analysts | 4,987 in 30 days (~166/day) |
+| Tower mix | End-user computing 43% · Server & Cloud 30% · Database 26% · Network 1% |
+| Fastest resolution time | 46 seconds per EUC incident |
+| Engineer-assist & chat runs | 856 |
+| Automation pack executions | 1,332 at 93.8% success |
+| Cost per execution | ~$0.23 |
+
+**Global food production company — live since August 2026.** The fastest-growing deployment, measured by depth of usage:
+
+| Metric | Value |
+|---|---|
+| Ticket executions | 7,053 at 97–98% success |
+| Cost per execution | ~$0.10 |
+| Weekly agent actions | 144 → 748 in five weeks |
+| Actions per power user | 6 → 44 in one month |
+| Week-over-week retention | 83% |
+| Active users | 58 in the last 30 days |
+| Bot response time | 16s → 10s after tuning |
+
+**Global data centre & connectivity provider — SOC CoResolve, live since September 2026.** Security operations deployment: IRIS case-management alerts converted into work items, with triage logic replayed against thousands of historical alerts across three tenants before go-live.
+
+**Global energy manufacturer — production upgrade July 2026.** Platform upgraded in production with a multilingual voice agent (English, Chinese, French); change-failure-cause-review training complete, with Windows and Unix towers onboarding.
+
+The metric that matters most isn't in these tables. It's the one you can't easily measure: **how many incidents were handled autonomously without anyone noticing**. That's the goal. The best automation is the one that makes the problem invisible.
 
 ---
 
@@ -256,7 +306,7 @@ The enterprises that adopt autonomous IT operations don't trust AI blindly — t
 
 ### 4. The Self-Improving Loop is the moat.
 
-Any competitor can build an AI agent. They can even build a multi-tenant platform. What they can't replicate immediately is 8,900+ executions of institutional learning baked into runtime skills. The longer the platform runs, the smarter it gets, the wider the gap widens.
+Any competitor can build an AI agent. They can even build a multi-tenant platform. What they can't replicate immediately is 12,000+ executions of institutional learning baked into runtime skills. The longer the platform runs, the smarter it gets, the wider the gap widens.
 
 ### 5. Product management at the platform layer requires a different mental model.
 
